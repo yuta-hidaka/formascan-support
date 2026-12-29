@@ -5,3 +5,5 @@ nav { display: flex; flex-wrap: wrap; gap: 1rem; }
 section { margin-block: 2.5rem; scroll-margin-top: 1rem; }
 a { text-underline-offset: .18em; }
 a:focus-visible { outline: .15rem solid; outline-offset: .15rem; }
+.languages { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .25rem 1rem; list-style: none; margin: 0; padding: 0; width: 100%; }
+.languages a { display: block; padding-block: .4rem; }
